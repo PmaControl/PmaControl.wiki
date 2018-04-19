@@ -6,4 +6,5 @@ cd /testpma
 git fetch
 git checkout -b develop origin/develop
 
-./install`
+./install
+```
