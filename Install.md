@@ -15,9 +15,9 @@ apt-get install mariadb-plugin-connect mariadb-plugin-spider mariadb-plugin-rock
 ## Installation des moteurs de stockage
 ```
 
-mysql> INSTALL SONAME 'ha_spider';
-mysql> INSTALL SONAME 'ha_rocksdb';
-mysql> INSTALL SONAME 'ha_connect';
+MariaDB [(none)]> INSTALL SONAME 'ha_spider';
+MariaDB [(none)]> INSTALL SONAME 'ha_rocksdb';
+MariaDB [(none)]> INSTALL SONAME 'ha_connect';
 
 ```
 
