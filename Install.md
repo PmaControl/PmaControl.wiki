@@ -55,6 +55,19 @@ curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/local/bin/composer
 ```
 
+## Téléchargement des sources de PmaControl
+```
+
+git clone https://github.com/Esysteme/PmaControl.git pmacontrol
+
+cd pmacontrol/
+git fetch
+git checkout -b develop origin/develop
+
+./install
+
+```
+
 ## Paramétrage d'Apache avec SSL
 
 ```
