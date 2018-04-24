@@ -40,9 +40,6 @@ a2enmod rewrite
 
 ## Paramétrage
 ```
-mkdir -p /RDC/www
-
-
 cd /etc/ssl/private
 openssl genrsa -aes128 -out pmacontrol.key 2048
 openssl rsa -in pmacontrol.key -out pmacontrol.key
@@ -51,6 +48,7 @@ openssl x509 -in pmacontrol.csr -out pmacontrol.crt -req -signkey pmacontrol.key
 ```
 ## Installation de composer
 ```
+
 curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/local/bin/composer
 ```
@@ -58,6 +56,8 @@ mv composer.phar /usr/local/bin/composer
 ## Téléchargement des sources de PmaControl
 ```
 
+mkdir -p /RDC/www
+cd /RDC/www
 git clone https://github.com/Esysteme/PmaControl.git pmacontrol
 
 cd pmacontrol/
