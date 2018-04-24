@@ -24,6 +24,9 @@ a2enmod rewrite
 ```
 
 
+
+
+
 ## Paramétrage
 ```
 mkdir -p /RDC/www
@@ -34,6 +37,13 @@ openssl genrsa -aes128 -out pmacontrol.key 2048
 openssl rsa -in pmacontrol.key -out pmacontrol.key
 openssl req -new -days 3650 -key pmacontrol.key -out pmacontrol.csr
 openssl x509 -in pmacontrol.csr -out pmacontrol.crt -req -signkey pmacontrol.key -days 3650
+
+## Installation de composer
+```
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar /usr/local/bin/composer
+```
+
 
 
 
@@ -138,8 +148,3 @@ cat > /etc/apache2/sites-enabled/default-ssl.conf << EOF
 EOF
 ```
 
-## Installation de composer
-```
-curl -sS https://getcomposer.org/installer | php
-mv composer.phar /usr/local/bin/composer
-```
