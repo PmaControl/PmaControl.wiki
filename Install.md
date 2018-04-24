@@ -44,9 +44,9 @@ curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/local/bin/composer
 ```
 
+## Paramétrage d'Apache avec SSL
 
-
-
+```
 cat > /etc/apache2/sites-enabled/default-ssl.conf << EOF
 
 <IfModule mod_ssl.c>
