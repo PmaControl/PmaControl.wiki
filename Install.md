@@ -12,6 +12,17 @@ chmod +x mariadb.sh
 apt-get install mariadb-plugin-connect mariadb-plugin-spider mariadb-plugin-rocksdb
 ```
 
+## Installation des moteurs de stockage
+```
+
+mysql> INSTALL SONAME 'ha_spider';
+mysql> INSTALL SONAME 'ha_rocksdb';
+mysql> INSTALL SONAME 'ha_connect';
+
+```
+
+
+
 ## Installation de PHP et du serveur Apache
 ```
 
