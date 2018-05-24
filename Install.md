@@ -7,7 +7,7 @@ cd /tmp
 wget https://raw.githubusercontent.com/Esysteme/Debian/master/mariadb.sh
 chmod +x mariadb.sh
 
-./mariadb.sh -p 'xfthGFSydygjsrtyjDTUtgfsh' -v 10.3 -d /RDC/mysql
+./mariadb.sh -p 'secret_password' -v 10.3 -d /var/lib/mysql
 
 apt-get install mariadb-plugin-connect mariadb-plugin-spider mariadb-plugin-rocksdb
 ```
