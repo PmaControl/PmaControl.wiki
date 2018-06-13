@@ -172,3 +172,6 @@ cat > /etc/apache2/sites-enabled/default-ssl.conf << EOF
 EOF
 ```
 
+<code>
+./install
+</code>
