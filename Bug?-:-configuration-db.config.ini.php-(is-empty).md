@@ -1,5 +1,7 @@
+Editer le fichier suivant avec vi ou votre éditeur favoris : 
+```bash
 vi configuration/db.config.ini.php
-
+```
 remplir la configuration minimal pour PmaControl comme ce qui suit : 
 
 ```ini
