@@ -1,4 +1,4 @@
-`
+``
 password=FFSfrsthtTBN
 
 apt-get update
@@ -57,4 +57,4 @@ composer install
 service apache2 restart
 
 
-./install`
+./install``
