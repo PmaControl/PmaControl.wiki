@@ -1,4 +1,4 @@
-# dump et load d'une base de donnée :
+# Dump et load d'une base de données :
 
 recupérer les bons IDs des serveurs sur PmaControl, le premier correspond à la base source le deuxieme à la base à rafraîchir.
 
