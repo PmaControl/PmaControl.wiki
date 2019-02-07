@@ -2,10 +2,10 @@
 
 recupérer les bons IDs des serveurs sur PmaControl, le premier correspond à la base source le deuxieme à la base à rafraîchir.
 
-1. le 1er paramètre : int, le serveur où on va effectuer le backup
-1. le 2er paramètre : int, le serveur où on va effectuer la restauration du backup précédent
-1. le 3eme paramètre : le nom de la base ou des bases à rafraichir. ("ALL" => toutes les bases)
-1. le 4eme : le répertoire où va être stocker le backup de manière temporaire
+* le 1er paramètre : int, le serveur où on va effectuer le backup
+* le 2er paramètre : int, le serveur où on va effectuer la restauration du backup précédent
+* le 3eme paramètre : le nom de la base ou des bases à rafraichir. ("ALL" => toutes les bases)
+* le 4eme paramètre : le répertoire où va être stocker le backup de manière temporaire
 
 
 ```
