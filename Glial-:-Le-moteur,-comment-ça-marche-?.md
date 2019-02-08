@@ -15,9 +15,12 @@ Glial est un framework PHP HMVC, dévlopé par le même autheur, le but du framw
 
 Un bloc (MVC) est composé, d'un controlleur, d'une vue et d'un modèle ; les deux derniers sont optionels.
 
-
+* Le controller : contient seulement l'intelligence du système
+* La vue : contient uniquement l'affichage de la page, mise en forme, etc...
+* Le modèle : contient des fonctions logique qui peuvent être utilisé dans toute l'application
 
 ## Fonctionement général
+
 
 
 ### Décomposition de l'url
@@ -26,11 +29,11 @@ Un bloc (MVC) est composé, d'un controlleur, d'une vue et d'un modèle ; les de
 
 * www.example.com : le nom de domaine (DNS)
 * en : la langue utilisé pour votre application
-** Controlleur :
-*** server : le nom du controller, correspond la class <code>Server</code> et au fichier (application/controller/Server.controller.php)
-*** main : le nom de la method de la class
-** La vue : 
-*** le fichier se trouve ici : application/view/Server/main.view.php
+* * Controlleur :
+* * * server : le nom du controller, correspond la class <code>Server</code> et au fichier (application/controller/Server.controller.php)
+* * * main : le nom de la method de la class
+* * La vue : 
+* * * le fichier PHP se trouve ici : application/view/Server/main.view.php
 
 ### Hiérarchie
 
