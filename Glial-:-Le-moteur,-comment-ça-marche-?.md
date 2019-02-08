@@ -32,14 +32,25 @@ Tous les blocs peuvent être l'un et l'autre, la seule difference est quel le BL
 Une fois se BLOC executer ce dernier peut apeller depuis sa vue, d'autre BLOC qui eux même peuvent a leur tour en appeller d'autre.
 Afin d'habiller la page (en mode graphique), le controller peut selelection un layout (spécifique ou par défault) via 
 ```php
-$this->layout_name = "nom du layout"
+$this->layout_name = "nom du layout";
 ```
-
-par default le layout : _application/layout/default.layout.php_ sera sélectioné
+par default le layout : `_application/layout/default.layout.php_` sera sélectioné
 
 
 ## Fonctionement général
 
+
+### Les principaux fichiers
+
+
+```
+Glial/Basic.php
+Glial/Bootstrap.php
+Glial/Router.php
+Glial/Synapse/Config.php
+Glial/Synapse/Controller.php
+Glial/Synapse/FactoryController.php
+Glial/Synapse/Validation.php
 
 
 ### Décomposition de l'url
