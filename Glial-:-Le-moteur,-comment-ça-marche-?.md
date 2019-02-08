@@ -17,7 +17,29 @@ Un bloc (MVC) est composé, d'un controlleur, d'une vue et d'un modèle ; les de
 
 
 
-## Fonctionement géléral
+## Fonctionement général
+
+
+### Décomposition de l'url
+
+> www.example.com/en/server/main
+
+* www.example.com : le nom de domaine (DNS)
+* en : la langue utilisé pour votre application
+
+** Controlleur :
+*** server : le nom du controller, correspond la class <code>Server</code> et au fichier (application/controller/Server.controller.php)
+*** main : le nom de la method de la class
+** La vue : 
+*** le fichier se trouve ici : application/view/Server/main.view.php
+
+### Hiérarchie
+
+* [your app]> index.php
+** [Glial]> Bootstrap.php
+*** [Glial]> Import des fichiers de config (configuration/*.php)
+*** [Glial]> Chargement des modules des bases (ACL, AUTH, I18n, Routeur, FactoryController, Monolog)
+*** [Glial]> Chargement du controller 
 
 
 
