@@ -2,12 +2,13 @@
 
 Voici un code en C :
 
+```C
 int main()
 {
     printf("Hello world!\n");
     return 0;
 }
-
+```
 
 
 ## Introduction
