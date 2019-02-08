@@ -3,7 +3,7 @@
 
 ## Introduction
 
-Glial est un framework PHP HMVC, dévlopé par le même autheur, le but du framwork de ce Framework sont les suivants : 
+Glial est un framework PHP __HMVC__, dévlopé par le même autheur, le but du framwork de ce Framework sont les suivants : 
 
 * Simple à comprendre (le moteur ne fait pas plus que quelques dizaine de fichiers PHP)
 * Convention plutôt que de la configuration à outrance
