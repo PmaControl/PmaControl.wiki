@@ -2,6 +2,9 @@
 
 recupérer les bons IDs des serveurs sur PmaControl, le premier correspond à la base source le deuxieme à la base à rafraîchir.
 
+Ce système utilise mydumper et myloader.
+
+
 * le 1er paramètre : int, le serveur où on va effectuer le backup
 * le 2er paramètre : int, le serveur où on va effectuer la restauration du backup précédent
 * le 3eme paramètre : le nom de la base ou des bases à rafraichir. ("ALL" => toutes les bases)
@@ -16,5 +19,7 @@ Ou la commande suivantes, mais comme il y a 2 DB pour avoir les metadata cohére
 
 `./glial database databaseRefresh 62 110 'confluence_rdc,jiradb' '/mysql/backup' --debug`
 
+
+> Il faut prendre en consideration que myloader désactive les binlogs pour importer les données donc si vous importer les données un Galera Cluster avec MariaDB cela marchera parfaitement et tous vos noeuds seront à jour, par contre si vous Galera Cluster avec MySQL 5.7, les autres nodes n'aurons que la définition des tables sans les données et votre cluster sera inconsitant.
 
 
