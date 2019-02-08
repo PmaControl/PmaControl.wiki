@@ -1,5 +1,8 @@
 # Glial le framework
 
+## Pourquoi ?
+
+Le but de cette article est de vous faire comprendre comment marche Glial et d'avoir les bases afin que cela améliorer vos contribution sur PmaControl.
 
 ## Introduction
 
@@ -21,6 +24,20 @@ Un bloc (MVC) est composé, d'un controlleur, d'une vue et d'un modèle ; les de
 * La vue : contient uniquement l'affichage de la page, mise en forme, etc...
 * Le modèle : contient des fonctions logique qui peuvent être utilisé dans toute l'application
 
+Les BLOC sont des 2 types differents : 
+* Un root
+* Une feuille
+
+Tous les blocs peuvent être l'un et l'autre, la seule difference est quel le BLOC root, c'est lui qui est apeller depuis l'url du navigateur ou depuis la ligne de commande.
+Une fois se BLOC executer ce dernier peut apeller depuis sa vue, d'autre BLOC qui eux même peuvent a leur tour en appeller d'autre.
+Afin d'habiller la page (en mode graphique), le controller peut selelection un layout (spécifique ou par défault) via 
+```php
+$this->layout_name = "nom du layout"
+```
+
+par default le layout : _application/layout/default.layout.php_ sera sélectioné
+
+
 ## Fonctionement général
 
 
@@ -32,19 +49,20 @@ Un bloc (MVC) est composé, d'un controlleur, d'une vue et d'un modèle ; les de
 * www.example.com : le nom de domaine (DNS)
 * en : la langue utilisé pour votre application
 * Controlleur :`
-  * server : le nom du controller, correspond la class <code>Server</code> et au fichier (application/controller/Server.controller.php)
-  * main : le nom de la method de la class
+   * server : le nom du controller, correspond la class <code>Server</code> et au fichier (application/controller/Server.controller.php)
+   * main : le nom de la method de la class
  * La vue : 
-  * le fichier PHP se trouve ici : application/view/Server/main.view.php
+   * le fichier PHP se trouve ici : application/view/Server/main.view.php
 
 ### Hiérarchie
 
 * [your app]> index.php
-** [Glial]> Bootstrap.php
-*** [Glial]> Import des fichiers de config (configuration/*.php)
-*** [Glial]> Chargement des modules des bases (ACL, AUTH, I18n, Routeur, FactoryController, Monolog)
-*** [Glial]> Chargement du controller 
-
+  * [Glial]> Bootstrap.php
+    * [Glial]> Import des fichiers de config (configuration/*.php)
+    * [Glial]> Chargement des modules des bases (ACL, AUTH, I18n, Routeur, FactoryController, Monolog)
+    * [Glial]> mode ligne de commande ou graphique ?
+    * [Glial]> AUTH Test / Login Password
+      * [Glial]> 
 
 
 ## Menu
