@@ -26,7 +26,6 @@ Un bloc (MVC) est composé, d'un controlleur, d'une vue et d'un modèle ; les de
 
 * www.example.com : le nom de domaine (DNS)
 * en : la langue utilisé pour votre application
-
 ** Controlleur :
 *** server : le nom du controller, correspond la class <code>Server</code> et au fichier (application/controller/Server.controller.php)
 *** main : le nom de la method de la class
