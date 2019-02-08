@@ -2,11 +2,12 @@
 
 Voici un code en C :
 
-```C
+```PHP
 int main()
 {
     printf("Hello world!\n");
     return 0;
+    $fdghfgh = 1;
 }
 ```
 
