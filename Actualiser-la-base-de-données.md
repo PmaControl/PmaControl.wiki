@@ -1,8 +1,8 @@
 # Dump et load d'une base de données :
 
-recupérer les bons IDs des serveurs sur PmaControl, le premier correspond à la base source le deuxieme à la base à rafraîchir.
+Recupérer les bons IDs des serveurs sur PmaControl, le premier correspond à la base source le deuxieme à la base à rafraîchir.
 
-Ce système utilise mydumper et myloader.
+> Ce système utilise mydumper et myloader.
 
 
 * le 1er paramètre : int, le serveur où on va effectuer le backup
