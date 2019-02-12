@@ -17,7 +17,7 @@ Recupérer les bons IDs des serveurs sur PmaControl, le premier correspond à la
 ```
 Ou la commande suivantes, mais comme il y a 2 DB pour avoir les metadata cohérente on va dumper toutes les bases et faire le restore que pour les 2 base de données spécifié. Mais cette dernière va prendre beaucoup plus de temps que les 2 précédentes, si les autres bases sont beaucoup plus grosses.
 
-`./glial database databaseRefresh 62 110 'confluence_rdc,jiradb' '/mysql/backup' --debug`
+`./glial database databaseRefresh 62 110 'confluence,jira' '/mysql/backup' --debug`
 
 
 > Il faut prendre en consideration que myloader désactive les binlogs pour importer les données donc si vous importer les données un Galera Cluster avec MariaDB cela marchera parfaitement et tous vos noeuds seront à jour, par contre si vous Galera Cluster avec MySQL 5.7, les autres nodes n'aurons que la définition des tables sans les données et votre cluster sera inconsitant.
