@@ -3,9 +3,9 @@
 ## L'arborescense du code
 
 * DeployRsaKey\index
- * POST
-  * Traitement des variables du formulaire 
-    * $this->Deploy2
+    * POST
+    * Traitement des variables du formulaire 
+       * $this->Deploy2
 * * * * * $this->parseUserKey($private, self::KEY_PUBLIC);
 * * * * * $this->parseUserKey($public, self::KEY_PRIVATE);
 * * * * * Ssh::connect
