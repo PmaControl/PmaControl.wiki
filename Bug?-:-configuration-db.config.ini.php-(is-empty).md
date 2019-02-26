@@ -26,7 +26,7 @@ Afin de regénérer l'intégralité du fichier vous devez lancer la commande sui
  
 
 ```bash
-./glial control updateConfig`
+./glial control updateConfig
 ```
 
 
