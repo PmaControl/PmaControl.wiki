@@ -14,7 +14,7 @@ chmod +x mariadb.sh
 
 
 
-./mariadb.sh -v 10.3 -p $password -d /data/mysql
+./mariadb.sh -v 10.4 -p $password -d /data/mysql
 
 
 apt-get install php7.2 apache2 graphviz php7.2-mysql php7.2-ldap php7.2-json php7.2-curl php7.2-cli php7.2-mbstring php7.2-intl php7.2-fpm libapache2-mod-php7.2 php7.2-gd php7.2-xml mariadb-plugin-rocksdb mariadb-plugin-spider
