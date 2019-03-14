@@ -58,7 +58,7 @@ mv composer.phar /usr/local/bin/composer
 
 mkdir -p /RDC/www
 cd /RDC/www
-git clone https://github.com/Esysteme/PmaControl.git pmacontrol
+git clone https://github.com/PmaControl/PmaControl.git pmacontrol
 
 cd pmacontrol/
 git fetch
