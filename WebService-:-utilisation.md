@@ -1,0 +1,45 @@
+La commande : 
+
+```
+curl -v -K password.tmp -F 'conf=config.json' "www.pmacontrol.com/en/webservice/pushServer"
+```
+
+Le fuchier password : 
+```
+
+
+
+```
+
+
+Le fichier json : (config.json)
+```
+{
+        "mysql": [{
+                "fqdn": "www.google.com",
+                "display_name": "@hostname",
+                "port": "3306",
+                "login": "pmacontrol",
+                "password": "secret_password",
+                "tag": ["text","datacenter1"],
+                "organization": "68Koncept",
+                "environment": "test",
+                "ssh_ip": "10.10.1.1",
+                "ssh_port": "22"
+        }],
+        "haproxy": [{
+                "fqdn": "my.haproxy.com",
+                "port": "3307",
+                "organization": "68Koncept",
+                "tag": ["text","datacenter1"],
+                "environment": "test",
+                "stats": {
+                        "path": "\/haproxy_stats;csv",
+                        "port": "9000",
+                        "login": "haproxy",
+                        "password": "secret_password"
+                }
+        }]
+}
+
+```
