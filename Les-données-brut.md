@@ -137,15 +137,15 @@ la bibliothèque se trouve ici :  `use App\Library\Extraction;` à inclure en d�
 
 * **variable** _array_ : un tableau qui contient toutes les données qui vont rechercher (elles doivent correspondre avec la liste dans `ts_variable`, si une valeur à le même nom il faut la prefixer en fonction de la provenance en la concaténant avec '::'. exemple : "serveur::ping"
 * **id_mysql_server** _array_ : (optionel) un tableau qui  contient la liste des id serveur (voir `mysql_server`), si cette élément est vide nous alons récupérer la liste complète des serveurs
-* **date** (optionel) 
+* **date** _(optionel) _
   * _array_ : on va chercher entre les 2 dates, la première étant la date la plus ancienne et la seconde la date la plus récente (si **range** est à false)
   * _array_ : on va chercher toutes les dates lister (si **range** est à true)
-  * string : pour chercher tous les éléments depuis un période 
+  * _string_ : pour chercher tous les éléments depuis un période 
     * 1 DAY
     * 15 MINUTE
     * 1 WEEK
-* **range** _boolean_ (optionel), voir les impactes avec le champs **date**
-* **graph** _boolean_ (optionel), si c'est a true on va automatiquement regrouper les données par variable, pour générer automatiquement les données au format JSON directement exploitable par `Chart.js`.
+* **range** _boolean_ _(optionel)_ : voir les impactes avec le champs **date**
+* **graph** _boolean_ _(optionel)_ : si c'est a true on va automatiquement regrouper les données par variable, pour générer automatiquement les données au format JSON directement exploitable par `Chart.js`.
 * ****
   
 
@@ -153,4 +153,3 @@ Utilise la méthode `extract` qui va remettre en forme les données à plat sous
 
 #### extract
 
-ce
