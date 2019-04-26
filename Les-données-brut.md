@@ -27,7 +27,7 @@ Afin d'améliorer les performances et d'avoir le maximum des données, les donn�
 * ts_value_slave_int
 * ts_value_slave_text
 
-Elles sont subdivisé par type de valeurs. Il y aura un seul `aria_block_size` par serveur, en revenche un serveur peux avoir plusieurs slaves, du coup toutes les valeurs de 'SHOW SLAVE STATUS' seront seront dupliqué autant de fois que le serveur aura de master.
+Elles sont subdivisé par type de valeurs. Il y aura un seul `aria_block_size` par serveur, en revenche un serveur peux avoir plusieurs masters, du coup toutes les valeurs de 'SHOW SLAVE STATUS' seront seront dupliqué autant de fois que le serveur aura de master.
 
 
 ## Les type de fichiers
