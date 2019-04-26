@@ -4,13 +4,11 @@ La commande :
 curl -v -K password.tmp -F 'conf=config.json' "www.pmacontrol.com/en/webservice/pushServer"
 ```
 
-Le fuchier password : 
+Le fichier password : 
 ```
 
 
-
 ```
-
 
 Le fichier json : (config.json)
 ```
