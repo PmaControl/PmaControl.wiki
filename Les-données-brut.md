@@ -120,5 +120,31 @@ Afin d'extraire facilement les données une librairie `Extraction` a été crée
 
 Par ailleurs cette bibliothèque à été optimisé à l'extrême afin d'utiliser les bons index, et d'améliorer les temps de reponses au maximum. Pour information pour une centaines de serveurs monitoré pendant un mois nous arrivons à une centaine de Go, soit 20 000 000 000 de lignes dans la table : `ts_value_general_int`.
 
+la bibliothèque se trouve ici :  `use App\Library\Extraction;` à inclure en début de controller
+
+
 ## Utilisation
 
+### Liste des méthodes
+
+* display
+* extract
+* getIdVariable
+* getServerList
+* graph
+
+#### display
+
+* variable _array_ : un tableau qui contient toutes les données qui vont rechercher (elles doivent correspondre avec la liste dans `ts_variable`, si une valeur à le même nom il faut la prefixer en fonction de la provenance en la concaténant avec '::'. exemple : "serveur::ping"
+* _id_mysql_server_ array : (optionel) un tableau qui  contient la liste des id serveur (voir `mysql_server`), si cette élément est vide nous alons récupérer la liste complète des serveurs
+* _date_ (optionel) 
+  * array : on va chercher entre les 2 dates, la première étant la date la plus ancienne et la seconde la date la plus récente
+  * string : pour chercher tous les éléments depuis un période
+    * 1 DAY 
+  
+
+Utilise la méthode `extract` qui va remettre en forme les données à plat sous forme d'un tableau par serveur
+
+#### extract
+
+ce
