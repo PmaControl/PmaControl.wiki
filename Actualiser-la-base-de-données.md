@@ -23,3 +23,17 @@ Ou la commande suivantes, mais comme il y a 2 DB pour avoir les metadata cohére
 > Il faut prendre en consideration que myloader désactive les binlogs pour importer les données donc si vous importer les données un Galera Cluster avec MariaDB cela marchera parfaitement et tous vos noeuds seront à jour, par contre si vous Galera Cluster avec MySQL 5.7, les autres nodes n'aurons que la définition des tables sans les données et votre cluster sera inconsitant.
 
 
+
+***
+# Savegarder spécifiquement une base de données 
+
+`./glial database databaseDump 74 'jira' '/mysql/backup/jira' --debug`
+
+***
+
+# Réstaurer spécifiquement une base de données
+
+`./glial database databaseLoad 74 'jira' '/mysql/backup/jira' --debug`
+
+
+
