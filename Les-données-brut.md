@@ -110,7 +110,24 @@ A chaque fois que l'on va enregistrer un jeu de données par type de fichier (`t
 # Le moteur
 
 ## La queue
+
+la queue est testable via la commande suivante :
+
+<code>
+./glial agent check_queue 21671
+</code>
+
+
 ## Les worker
+
+Lancement des worker en mode manuel avec la commande : 
+
+<code>
+./glial agent check_queue 21671
+</code>
+
+
+
 ## l'intégration
 
 # Extraction des données
