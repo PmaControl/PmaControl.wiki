@@ -18,4 +18,14 @@ image.jpg or image.png
 install.php
 uninstall.php
 upgrade.php
- 
+
+Actually the update section is not develop.
+
+# Plugin available scenary :
+He must be in pmacontrol plugin directory. (after 68koncept validation process)
+WebPage to list all plugin available http://_pmacontrol_web_/fr/plugin/all
+WebPage to regenerate plugin json list http://_pmacontrol_web_/fr/plugin/generationjson
+
+# Your local PMAControl will update his plugin database every 24 hours based on th json available on _pmacontrol_web_.
+
+U can now install and remove easily plugins from ur local _pmacontrol_.
