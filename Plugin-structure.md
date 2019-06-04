@@ -32,6 +32,6 @@ He must be in pmacontrol plugin directory. (after 68koncept validation process)
 WebPage to list all plugin available http://_pmacontrol_web_/en/plugin/all
 WebPage to regenerate plugin json list http://_pmacontrol_web_/en/plugin/generationjson
 
-Your local PMAControl will update his plugin database every 24 hours based on th json available on _pmacontrol_web_.
+Your local PMAControl will update his plugin database every 24 hours based on the json available on _pmacontrol_web_.
 
 You can now install and remove easily plugins from your local _pmacontrol_.
