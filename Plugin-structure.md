@@ -9,22 +9,20 @@ The first level of the archive must be composed of a directory named "PluginName
 
 In this directory u have this structure : 
 * Name-1.2  
-*   controller (your new controller files for your plugin )
-*   sql  
-  -    install.sql  
-  -    uninstall.sql  
-  -    update.sql  
-
-
-*    view // you new view files for your plugin  
-*    image.jpg or image.png  
-*    install.php  
-*    uninstall.php  
-*    upgrade.php  
+  * controller (your new controller files for your plugin )
+  * sql  
+    * install.sql  
+    * uninstall.sql  
+    * update.sql  
+  * view // you new view files for your plugin  
+  * image.jpg or image.png  
+  * install.php  
+  * uninstall.php  
+  * upgrade.php  
 
 Actually the update section is not develop.
 
-# Plugin available scenary :
+# Plugin available scenary
 
 He must be in pmacontrol plugin directory. (after 68koncept validation process)
 WebPage to list all plugin available http://_pmacontrol_web_/en/plugin/all
