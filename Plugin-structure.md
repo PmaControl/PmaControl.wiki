@@ -10,11 +10,15 @@ The first level of the archive must be composed of a directory named "PluginName
 In this directory u have this structure : 
 * Name-1.2  
   * controller (your new controller files for your plugin )
+    * Name.controller.php
   * sql  
     * install.sql  
     * uninstall.sql  
     * update.sql  
   * view // you new view files for your plugin  
+    * index.view.php
+    * edit.view.php
+    * delete.view.php
   * image.jpg or image.png  
   * install.php  
   * uninstall.php  
