@@ -1,6 +1,7 @@
 # Plugin construction
 
-If you want to add a plugin to PMAControl u have to submit a plugin to 68koncept.
+If you want to add a plugin to PMAControl you have to submit a plugin to 68koncept.
+
 A plugin is a zip archive named "v1.2.zip" where 1.2 is the version of the plugin.
 
 The plugin will be put in the name of the plugin directory.
