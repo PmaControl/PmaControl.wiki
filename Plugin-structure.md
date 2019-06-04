@@ -24,7 +24,7 @@ In this directory u have this structure :
   * uninstall.php  
   * upgrade.php  
 
-Actually the update section is not develop.
+Actually the update section is not expanded.
 
 # Plugin available scenary
 
