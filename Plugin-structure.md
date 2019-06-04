@@ -18,7 +18,7 @@ In this directory u have this structure :
 *    image.jpg or image.png  
 *    install.php  
 *    uninstall.php  
-upgrade.php  
+*    upgrade.php  
 
 Actually the update section is not develop.
 
