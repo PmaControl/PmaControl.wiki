@@ -11,15 +11,13 @@ In this directory u have this structure :
 *  Name-1.2  
 *    controller // your new controller files for your plugin  
 *    sql  
-
-
-| |-install.sql  
-| |-uninstall.sql  
-| |-update.sql  
-|-view // you new view files for your plugin  
-image.jpg or image.png  
-install.php  
-uninstall.php  
+*      install.sql  
+*      uninstall.sql  
+*      update.sql  
+*    view // you new view files for your plugin  
+*    image.jpg or image.png  
+*    install.php  
+*    uninstall.php  
 upgrade.php  
 
 Actually the update section is not develop.
