@@ -26,7 +26,7 @@ In this directory u have this structure :
 
 Actually the update section is not develop.
 
-# Plugin available scenary
+# Plugin available scenary
 
 He must be in pmacontrol plugin directory. (after 68koncept validation process)
 WebPage to list all plugin available http://_pmacontrol_web_/en/plugin/all
