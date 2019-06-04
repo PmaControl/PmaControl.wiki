@@ -9,7 +9,7 @@ The first level of the archive must be composed of a directory named "PluginName
 
 In this directory u have this structure : 
 *  Name-1.2  
-*    controller // your new controller files for your plugin  
+*    controller (your new controller files for your plugin )
 *    sql  
 *      install.sql  
 *      uninstall.sql  
@@ -26,9 +26,9 @@ Actually the update section is not develop.
 # Plugin available scenary :
 
 He must be in pmacontrol plugin directory. (after 68koncept validation process)
-WebPage to list all plugin available http://_pmacontrol_web_/fr/plugin/all
-WebPage to regenerate plugin json list http://_pmacontrol_web_/fr/plugin/generationjson
+WebPage to list all plugin available http://_pmacontrol_web_/en/plugin/all
+WebPage to regenerate plugin json list http://_pmacontrol_web_/en/plugin/generationjson
 
 Your local PMAControl will update his plugin database every 24 hours based on th json available on _pmacontrol_web_.
 
-U can now install and remove easily plugins from ur local _pmacontrol_.
+You can now install and remove easily plugins from your local _pmacontrol_.
