@@ -8,9 +8,9 @@ The plugin will be put in the name of the plugin directory.
 The first level of the archive must be composed of a directory named "PluginName-VersionNumber" in this form : `Name-1.2`
 
 In this directory u have this structure : 
-*  Name-1.2  
-*    controller (your new controller files for your plugin )
-*    sql  
+* Name-1.2  
+*   controller (your new controller files for your plugin )
+*   sql  
   -    install.sql  
   -    uninstall.sql  
   -    update.sql  
