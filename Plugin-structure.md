@@ -8,22 +8,30 @@ The plugin will be put in the name of the plugin directory.
 
 The first level of the archive must be composed of a directory named "PluginName-VersionNumber" in this form : `Name-1.2`
 
-In this directory u have this structure : 
+In this directory you have this structure : 
 * Name-1.2  
-  * controller (your new controller files for your plugin )
+  * controller
     * Name.controller.php
+  * Library
+    * YourLibrary.php (if needed)
   * sql  
     * install.sql  
     * uninstall.sql  
     * update.sql  
-  * view // you new view files for your plugin  
-    * index.view.php
-    * edit.view.php
-    * delete.view.php
+  * view  
+    * Name
+      * index.view.php
+      * edit.view.php
+      * delete.view.php
   * image.jpg or image.png  
   * install.php  
   * uninstall.php  
   * upgrade.php  
+
+L'arborescence des répertoires `controller` et `view` est similaire à celui de votre PmaControl les fichiers 
+
+
+
 
 Actually the update section is not expanded.
 
