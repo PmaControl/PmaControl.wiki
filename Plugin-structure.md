@@ -15,6 +15,7 @@ In this directory u have this structure :
 *      uninstall.sql  
 *      update.sql  
 
+
 *    view // you new view files for your plugin  
 *    image.jpg or image.png  
 *    install.php  
