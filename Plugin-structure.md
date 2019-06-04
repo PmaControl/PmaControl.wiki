@@ -11,9 +11,9 @@ In this directory u have this structure :
 *  Name-1.2  
 *    controller (your new controller files for your plugin )
 *    sql  
-*      install.sql  
-*      uninstall.sql  
-*      update.sql  
+  -    install.sql  
+  -    uninstall.sql  
+  -    update.sql  
 
 
 *    view // you new view files for your plugin  
