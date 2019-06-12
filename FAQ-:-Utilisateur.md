@@ -6,5 +6,24 @@ Non, PmaControl n'est pas compatible avec windows, et ce n'ai pas prévu. Par ai
 
 Les données récupérer par PmaControl sont stocké à plat dans les tables qui commence par `'ts_%'` qui sont partitioné par jour pour des raisons de volumétrie et de performances, les partitions les plus anciennes sont effacé.
 
-* Les partitions plus agées de 14 jours
+* Les partitions agées de plus de 14 jours
 * Quand la partition ou se trouve le datadir de MySQL est occupé à plus de 80%.
+
+Les Variables sont rafraichient uniquement ci ces dernières ont été modifier pour économiser de l'espace disque. Dans un cas où la dernière modification se trouverait dans la partition que l'on vient de DROPER il faut forcer la mise jour des variables. (Ce traitement est automatique, mais dans certain cas ou le serveur redémarre ou a été interrompu pedant plus d'une journée cette état peut survenir.
+
+Ce problème peut survenir sur un PmaControl de test (installé sur un Laptop et que les nouvelles partitions n'ont pas pu être créé)
+
+Pour résoudre ces problèmes il suffit d'aller sur l'écran : 
+
+`Home > Settings > Daemon` et de clicker sur le bouton `Refresh all`
+
+**#1286 - Unknown storage engine 'ROCKSDB'**
+
+Ce problème survient généralement lorsque MySQL n'a plus d'espace sur le disque. Il faut s'assurer que le datadir de MySQL à suffisamment d'espace.
+
+
+il suffit d'éteindre le serveur MySQL : `service mysql stop`
+
+lancer la commande suivante : `mysqld --tc-heuristic-recover rollback`
+
+enfin redémarrer le serveur MySQL : `service mysql start`
