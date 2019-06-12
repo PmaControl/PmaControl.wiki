@@ -29,6 +29,6 @@ lancer la commande suivante : `mysqld --tc-heuristic-recover rollback`
 enfin redémarrer le serveur MySQL : `service mysql start`
 
 
-* ** Sur quel distribution GNU/Linux puis-je installer PmaControl ?**
+* **Sur quel distribution GNU/Linux puis-je installer PmaControl ?**
 
 PmaControl est testé en permanance sur Ubunutu et Debian, néanmoins il est possible de l'installer sur RedHat et CentOS sans trop de difficulté.
