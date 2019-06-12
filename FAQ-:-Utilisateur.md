@@ -1,12 +1,9 @@
-* **Est-ce que PmaControl est compatible avec Windows? Est-ce que c'est prévue ?**
+> **Est-ce que PmaControl est compatible avec Windows? Est-ce que c'est prévue ?**
 
 Non, PmaControl n'est pas compatible avec windows, et ce n'ai pas prévu. Par ailleurs PmaControl utilise des fonctions système qu'il serait très compliqué à implémenter sur windows.
 
-
 ***
-
-
-* **Dans le tableau de bord principale, la version de MySQL ainsi que d'autres variables ne s'affiche plus ?**
+> **Dans le tableau de bord principale, la version de MySQL ainsi que d'autres variables ne s'affiche plus ?**
 
 Les données récupérer par PmaControl sont stocké à plat dans les tables qui commence par `'ts_%'` qui sont partitioné par jour pour des raisons de volumétrie et de performances, les partitions les plus anciennes sont effacé.
 
@@ -25,7 +22,7 @@ Pour résoudre ces problèmes il suffit d'aller sur l'écran :
 ***
 
 
-* **Erreur : #1286 - Unknown storage engine 'ROCKSDB'**
+> **Erreur : #1286 - Unknown storage engine 'ROCKSDB'**
 
 Ce problème survient généralement lorsque MySQL n'a plus d'espace sur le disque. Il faut s'assurer que le datadir de MySQL à suffisamment d'espace.
 
