@@ -3,6 +3,8 @@
 Non, PmaControl n'est pas compatible avec windows, et ce n'ai pas prévu. Par ailleurs PmaControl utilise des fonctions système qu'il serait très compliqué à implémenter sur windows.
 
 
+***
+
 
 * **Dans le tableau de bord principale, la version de MySQL ainsi que d'autres variables ne s'affiche plus ?**
 
@@ -20,6 +22,8 @@ Pour résoudre ces problèmes il suffit d'aller sur l'écran :
 `Home > Settings > Daemon` et de clicker sur le bouton `Refresh all`
 
 
+***
+
 
 * **Erreur : #1286 - Unknown storage engine 'ROCKSDB'**
 
@@ -33,7 +37,7 @@ lancer la commande suivante : `mysqld --tc-heuristic-recover rollback`
 enfin redémarrer le serveur MySQL : `service mysql start`
 
 
-
-* **Sur quel distribution GNU/Linux puis-je installer PmaControl ?**
+***
+> Sur quel distribution GNU/Linux puis-je installer PmaControl ?
 
 PmaControl est testé en permanance sur Ubunutu et Debian, néanmoins il est possible de l'installer sur RedHat et CentOS sans trop de difficulté.
