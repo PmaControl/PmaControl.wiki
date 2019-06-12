@@ -17,7 +17,7 @@ Pour résoudre ces problèmes il suffit d'aller sur l'écran :
 
 `Home > Settings > Daemon` et de clicker sur le bouton `Refresh all`
 
-**#1286 - Unknown storage engine 'ROCKSDB'**
+**Erreur : #1286 - Unknown storage engine 'ROCKSDB'**
 
 Ce problème survient généralement lorsque MySQL n'a plus d'espace sur le disque. Il faut s'assurer que le datadir de MySQL à suffisamment d'espace.
 
