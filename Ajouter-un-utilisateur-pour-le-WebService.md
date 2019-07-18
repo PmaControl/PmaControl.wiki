@@ -1,1 +1,18 @@
-> ./glial Webservice addAccount /data/www/pmacontrol/configuration/config.json --debug
+> ./glial Webservice addAccount /path/to/config.json --debug
+
+
+Une fois excuter vous devez voir la ligne dans la table :
+
+
+```
+
+MariaDB [pmacontrol]> SELECT * FROM `webservice_user`;
++----+-----------+------+------+------------------------------------------------------------------------------------------+------------+
+| id | id_client | user | host | password                                                                                 | is_enabled |
++----+-----------+------+------+------------------------------------------------------------------------------------------+------------+
+|  1 |         2 | salt | %    | 3mVA2E0_DjWzECMA9uRmVMAPiVXdVCICTfN7OGc3YLSkx8dc83tDRe9wnK3YhJMWTmpkMWMxSnZTVFZrZUV3MQ,, |          1 |
++----+-----------+------+------+------------------------------------------------------------------------------------------+------------+
+1 row in set (0.000 sec)
+
+
+```
