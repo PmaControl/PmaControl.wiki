@@ -10,7 +10,7 @@ MariaDB [pmacontrol]> SELECT * FROM `webservice_user`;
 +----+-----------+------+------+------------------------------------------------------------------------------------------+------------+
 | id | id_client | user | host | password                                                                                 | is_enabled |
 +----+-----------+------+------+------------------------------------------------------------------------------------------+------------+
-|  1 |         2 | salt | %    | 3mVA2E0_DjWzECMA9uRmVMAPiVXdVCICTfN7OGc3YLSkx8dc83tDRe9wnK3YhJMWTmpkMWMxSnZTVFZrZUV3MQ,, |          1 |
+|  1 |         2 | salt | %    | 3mVA2E0_DjWzECMA9uRmVMAPiVXdVCIjTfNHOGc3YLSkx8dc83tDZe9wnK3YhJMWTmpkMZMxSnZTVFZrZUV3Mz,, |          1 |
 +----+-----------+------+------+------------------------------------------------------------------------------------------+------------+
 1 row in set (0.000 sec)
 
