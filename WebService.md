@@ -1,3 +1,6 @@
+# Ajouter un utilisateur pour le webservice
+
+
 ```
 cat > /tmp/webservice.json << EOF
 
@@ -33,3 +36,9 @@ MariaDB [pmacontrol]> SELECT * FROM `webservice_user`;
 
 
 ```
+
+
+# Ajouter automatiquement un server MySQL via le webservice
+
+
+
