@@ -1,4 +1,21 @@
-> ./glial Webservice addAccount /path/to/config.json --debug
+```
+cat > /tmp/webservice.json << EOF
+
+{
+"webservice": [{
+    "user": "webservice",
+    "host": "%",
+    "password": "my_secret_password",
+    "organization": "68Koncept"
+  }]
+}
+EOF
+
+```
+
+
+
+> ./glial Webservice addAccount /tmp/webservice.json --debug
 
 
 Une fois excuter vous devez voir la ligne dans la table :
