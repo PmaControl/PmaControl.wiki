@@ -41,10 +41,9 @@ MariaDB [pmacontrol]> SELECT * FROM `webservice_user`;
 # Ajouter automatiquement un server MySQL via le webservice
 
 
-Le fichier password : 
+Le fichier password : /tmp/password.tmp
 ```
-
-
+user=name_uwer:***************
 ```
 
 Le fichier json : (config.json)
@@ -83,6 +82,6 @@ Le fichier json : (config.json)
 La commande : 
 
 ```
-curl -v -K /tmp/password.tmp -F 'conf=/tmp/config.json' "www.pmacontrol.com/en/webservice/pushServer"
+curl -v -K /tmp/password.tmp -F 'conf=@/tmp/config.json' "www.pmacontrol.com/en/webservice/pushServer"
 ```
 
