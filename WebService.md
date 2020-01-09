@@ -43,7 +43,7 @@ MariaDB [pmacontrol]> SELECT * FROM `webservice_user`;
 
 Le fichier password : /tmp/password.tmp
 ```
-user=name_uwer:***************
+user=name_uwer:secret_password
 ```
 
 Le fichier json : (config.json)
