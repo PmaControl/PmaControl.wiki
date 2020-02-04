@@ -14,7 +14,7 @@ chmod +x mariadb.sh
 
 
 
-./mariadb.sh -v 10.4 -p $password -d /data/mysql
+./mariadb.sh -v 10.4 -p $password -d /srv/mysql
 
 
 apt-get install php7.2 apache2 graphviz php7.2-mysql php7.2-ldap php7.2-json php7.2-curl php7.2-cli php7.2-mbstring php7.2-intl php7.2-fpm libapache2-mod-php7.2 php7.2-gd php7.2-xml mariadb-plugin-rocksdb mariadb-plugin-spider
@@ -34,21 +34,21 @@ a2enconf php7.2-fpm
 a2enmod rewrite
 
 
-sed -i 's/\/var\/www/\/data\/www/g' /etc/apache2/apache2.conf
+sed -i 's/\/var\/www/\/srv\/www/g' /etc/apache2/apache2.conf
 
-sed -i 's/\/var\/www\/html/\/data\/www/g' /etc/apache2/sites-enabled/000-default.conf
+sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.conf
 
 awk '/AllowOverride/ && ++i==3 {sub(/None/,"All")}1' /etc/apache2/apache2.conf > /tmp/xfgh && mv /tmp/xfgh /etc/apache2/apache2.conf
 
 
-mkdir -p /data/www/
-cd /data/www/
+mkdir -p /data/srv/
+cd /data/srv/
 
 curl -sS https://getcomposer.org/installer | php --
 mv composer.phar /usr/local/bin/composer
 
 
-cd /data/www/
+cd /srv/www/
 
 git clone https://github.com/PmaControl/PmaControl.git pmacontrol
 
