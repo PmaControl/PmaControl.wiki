@@ -5,7 +5,7 @@ apt-get update
 apt-get -y upgrade
 
 
-wget https://raw.githubusercontent.com/Esysteme/Debian/master/mariadb.sh
+wget https://raw.githubusercontent.com/Esysteme/Debian/76bd0a4b77ba8c2abcea0d269c086900b2ec4e49/mariadb.sh
 
 
 apt-get -y install bc
