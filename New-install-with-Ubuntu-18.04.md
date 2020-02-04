@@ -41,8 +41,8 @@ sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.
 awk '/AllowOverride/ && ++i==3 {sub(/None/,"All")}1' /etc/apache2/apache2.conf > /tmp/xfgh && mv /tmp/xfgh /etc/apache2/apache2.conf
 
 
-mkdir -p /data/srv/
-cd /data/srv/
+mkdir -p /srv/www/
+cd /srv/www/
 
 curl -sS https://getcomposer.org/installer | php --
 mv composer.phar /usr/local/bin/composer
