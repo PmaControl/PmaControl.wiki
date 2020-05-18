@@ -34,9 +34,9 @@ a2enconf php7.3-fpm
 a2enmod rewrite
 
 
-sed -i 's/\/var\/www/\/srv\/www/g' /etc/apache2/apache2.conf
+#sed -i 's/\/var\/www/\/srv\/www/g' /etc/apache2/apache2.conf
 
-sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.conf
+#sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.conf
 
 awk '/AllowOverride/ && ++i==3 {sub(/None/,"All")}1' /etc/apache2/apache2.conf > /tmp/xfgh && mv /tmp/xfgh /etc/apache2/apache2.conf
 
