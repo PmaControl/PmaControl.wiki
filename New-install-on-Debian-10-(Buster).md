@@ -29,7 +29,7 @@ mysql -e  "INSTALL SONAME 'ha_rocksdb'"
 
 
 a2enmod proxy_fcgi setenvif
-a2enconf php7.2-fpm
+a2enconf php7.3-fpm
 
 a2enmod rewrite
 
