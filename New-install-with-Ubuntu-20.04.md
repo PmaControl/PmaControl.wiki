@@ -17,10 +17,10 @@ chmod +x mariadb.sh
 ./mariadb.sh -v 10.4 -p $password -d /srv/mysql
 
 
-apt-get install php7.2 apache2 graphviz php7.2-mysql php7.2-ldap php7.2-json php7.2-curl php7.2-cli php7.2-mbstring php7.2-intl php7.2-fpm libapache2-mod-php7.2 php7.2-gd php7.2-xml mariadb-plugin-rocksdb mariadb-plugin-spider
+apt-get install php7.3 apache2 graphviz php7.3-mysql php7.3-ldap php7.3-json php7.3-curl php7.3-cli php7.3-mbstring php7.3-intl php7.3-fpm libapache2-mod-php7.3 php7.3-gd php7.3-xml mariadb-plugin-rocksdb mariadb-plugin-spider
 
 
-apt-get install beanstalkd
+#apt-get install beanstalkd
 
 service mysql restart
 
@@ -29,14 +29,14 @@ mysql -e  "INSTALL SONAME 'ha_rocksdb'"
 
 
 a2enmod proxy_fcgi setenvif
-a2enconf php7.2-fpm
+a2enconf php7.3-fpm
 
 a2enmod rewrite
 
 
-sed -i 's/\/var\/www/\/srv\/www/g' /etc/apache2/apache2.conf
+#sed -i 's/\/var\/www/\/srv\/www/g' /etc/apache2/apache2.conf
 
-sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.conf
+#sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.conf
 
 awk '/AllowOverride/ && ++i==3 {sub(/None/,"All")}1' /etc/apache2/apache2.conf > /tmp/xfgh && mv /tmp/xfgh /etc/apache2/apache2.conf
 
