@@ -34,21 +34,18 @@ a2enconf php7.3-fpm
 a2enmod rewrite
 
 
-#sed -i 's/\/var\/www/\/srv\/www/g' /etc/apache2/apache2.conf
-
-#sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.conf
 
 awk '/AllowOverride/ && ++i==3 {sub(/None/,"All")}1' /etc/apache2/apache2.conf > /tmp/xfgh && mv /tmp/xfgh /etc/apache2/apache2.conf
 
 
-mkdir -p /srv/www/
-cd /srv/www/
+mkdir -p /var/www/
+cd /var/www/
 
 curl -sS https://getcomposer.org/installer | php --
 mv composer.phar /usr/local/bin/composer
 
 
-cd /srv/www/
+cd /var/www/
 
 git clone https://github.com/PmaControl/PmaControl.git pmacontrol
 
