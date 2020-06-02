@@ -18,8 +18,9 @@ chmod +x mariadb.sh
 ./mariadb.sh -v 10.4 -p $password -d /srv/mysql
 
 
-apt-get install php7.3 apache2 graphviz php7.3-mysql php7.3-ldap php7.3-json php7.3-curl php7.3-cli php7.3-mbstring php7.3-intl php7.3-fpm libapache2-mod-php7.3 php7.3-gd php7.3-xml mariadb-plugin-rocksdb mariadb-plugin-spider
+apt-get install php7.4 apache2 graphviz php7.4-mysql php7.4-ldap php7.4-json php7.4-curl php7.4-cli php7.4-mbstring php7.4-intl php7.4-fpm libapache2-mod-php7.4 php7.4-gd php7.4-xml 
 
+apt-get install mariadb-plugin-rocksdb mariadb-plugin-spider
 
 #apt-get install beanstalkd
 
