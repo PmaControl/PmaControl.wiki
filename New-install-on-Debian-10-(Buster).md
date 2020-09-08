@@ -13,6 +13,7 @@ apt-get -y install bc
 chmod +x mariadb.sh
 
 apt install gnupg
+apt-get install -y wget gnupg2 lsb-release
 
 ./mariadb.sh -v 10.4 -p $password -d /srv/mysql
 
