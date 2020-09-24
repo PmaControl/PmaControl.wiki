@@ -5,15 +5,18 @@ apt-get update
 apt-get -y upgrade
 
 
-wget https://raw.githubusercontent.com/Esysteme/Debian/76bd0a4b77ba8c2abcea0d269c086900b2ec4e49/mariadb.sh
-
 apt-get -y install curl
 apt-get -y install bc
-
-chmod +x mariadb.sh
-
 apt install gnupg
 apt-get install -y wget gnupg2 lsb-release
+
+cd /tmp
+git clone https://github.com/PmaControl/Toolkit.git
+
+cd Toolkit
+chmod +x mariadb.sh
+
+
 
 ./mariadb.sh -v 10.4 -p $password -d /srv/mysql
 
