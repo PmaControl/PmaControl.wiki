@@ -4,7 +4,7 @@ password=FFSfrsthtTBN
 apt-get update
 apt-get -y upgrade
 
-
+apt-get install zip unzip
 apt-get -y install curl
 apt-get -y install bc
 apt install gnupg
