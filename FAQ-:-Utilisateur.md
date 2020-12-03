@@ -29,7 +29,7 @@ Ce problème survient généralement lorsque MySQL n'a plus d'espace sur le disq
 
 il suffit d'éteindre le serveur MySQL : `service mysql stop`
 
-lancer la commande suivante : `mysqld --tc-heuristic-recover rollback`
+lancer la commande suivante : `mysqld --tc-heuristic-recover=rollback`
 
 enfin redémarrer le serveur MySQL : `service mysql start`
 
