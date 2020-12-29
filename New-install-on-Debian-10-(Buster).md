@@ -7,6 +7,7 @@ apt-get -y install lsb-release
 apt-get install zip unzip
 apt-get -y install curl
 apt-get -y install bc
+apt-get -y install wget
 apt install gnupg
 apt-get install -y wget gnupg2 lsb-release
 
