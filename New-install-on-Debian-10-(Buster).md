@@ -10,6 +10,7 @@ apt-get -y install bc
 apt-get -y install wget
 apt install gnupg
 apt-get install -y wget gnupg2 lsb-release
+apt install -y git 
 
 cd /tmp
 git clone https://github.com/PmaControl/Toolkit.git
