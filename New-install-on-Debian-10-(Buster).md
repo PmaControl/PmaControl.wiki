@@ -66,7 +66,7 @@ cd pmacontrol
 git pull origin develop
 git config core.fileMode false
 
-composer install
+composer install -n
 
 service apache2 restart
 
