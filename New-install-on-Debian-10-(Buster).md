@@ -14,6 +14,7 @@ apt install -y gnupg
 apt-get install -y wget gnupg2 lsb-release
 apt install -y git 
 apt install -y tig
+apt-get install -y net-tools
 
 cd /tmp
 git clone https://github.com/PmaControl/Toolkit.git
