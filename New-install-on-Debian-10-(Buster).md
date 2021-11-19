@@ -93,7 +93,7 @@ cat > /tmp/config.json << EOF
   "organization": [
     "68Koncept"
   ],
-  "webroot": "/",
+  "webroot": "/pmacontrol/",
   "ldap": {
     "enabled": false,
     "url": "pmacontrol.68koncept.com",
