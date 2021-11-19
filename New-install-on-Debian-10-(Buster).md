@@ -86,7 +86,7 @@ cat > /tmp/config.json << EOF
     "ip": "127.0.0.1",
     "port": 3306,
     "user": "pmacontrol",
-    "password": "skyvodka",
+    "password": "${pwd_pmacontrol}",
     "database": "pmacontrol"
   },
   "organization": [
@@ -141,7 +141,10 @@ EOF
 
 
 
-./install
+./install -c /tmp/config.json
+
+echo "Login : admin"
+echo "Password : ${pwd_pmacontrol}"
 ```
 
 
