@@ -1,5 +1,8 @@
 ```
-password=FFSfrsthtTBN
+
+
+
+password=$(date +%s | sha256sum | base64 | head -c 32 ; echo)
 
 apt-get update
 apt-get -y upgrade
@@ -25,7 +28,7 @@ chmod +x install-mariadb.sh
 
 apt-get -y install php7.3 apache2 graphviz php7.3-mysql php7.3-ldap php7.3-json php7.3-curl php7.3-cli php7.3-mbstring php7.3-intl php7.3-fpm libapache2-mod-php7.3 php7.3-gd php7.3-xml
 
-apt-get -y install mariadb-plugin-rocksdb mariadb-plugin-spider
+apt-get -y install mariadb-plugin-rocksdb 
 
 
 
@@ -34,7 +37,6 @@ apt-get -y install mariadb-plugin-rocksdb mariadb-plugin-spider
 service mysql restart
 
 mysql -e  "INSTALL SONAME 'ha_spider'"
-mysql -e  "INSTALL SONAME 'ha_rocksdb'"
 
 
 a2enmod proxy_fcgi setenvif
@@ -49,13 +51,11 @@ sed -i 's/\/var\/www\/html/\/srv\/www/g' /etc/apache2/sites-enabled/000-default.
 
 awk '/AllowOverride/ && ++i==3 {sub(/None/,"All")}1' /etc/apache2/apache2.conf > /tmp/xfgh && mv /tmp/xfgh /etc/apache2/apache2.conf
 
-
 mkdir -p /srv/www/
 cd /srv/www/
 
 curl -sS https://getcomposer.org/installer | php --
 mv composer.phar /usr/local/bin/composer
-
 
 cd /srv/www/
 
@@ -69,8 +69,9 @@ git config core.fileMode false
 
 composer install
 
-service apache2 restart
 
+
+service apache2 restart
 
 ./install
 ```
