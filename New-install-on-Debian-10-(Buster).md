@@ -114,13 +114,12 @@ cat > /tmp/config.json << EOF
     "Super administrator": [
       {
         "email": "nicolas.dupont@france.com",
-	"user": "admin",
         "firstname": "Nicolas",
         "lastname": "DUPONT",
         "country": "France",
         "city": "Paris",
-        "login": "nicolas", 
-	"password": "${pwd_admin}"
+        "login": "admin", 
+        "password": "${pwd_admin}"
       }
     ]
   },
