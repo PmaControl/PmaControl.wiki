@@ -13,6 +13,7 @@ apt-get -y install wget
 apt install -y gnupg
 apt-get install -y wget gnupg2 lsb-release
 apt install -y git 
+apt install -y tig
 
 cd /tmp
 git clone https://github.com/PmaControl/Toolkit.git
