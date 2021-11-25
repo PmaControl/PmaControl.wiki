@@ -1,21 +1,35 @@
 ```
-password=FFSfrsthtTBN
 
 apt-get update
 apt-get -y upgrade
 
 
-wget https://raw.githubusercontent.com/Esysteme/Debian/76bd0a4b77ba8c2abcea0d269c086900b2ec4e49/mariadb.sh
 
-apt-get -y install git
-apt-get -y install bc curl
+password=$(date +%s | sha256sum | base64 | head -c 32 ; echo)
+
+apt-get update
+apt-get -y upgrade
+apt-get -y install lsb-release
+apt-get -y install zip unzip
+apt-get -y install curl
+apt-get -y install bc
+apt-get -y install wget
+apt install -y gnupg
+apt-get install -y wget gnupg2 lsb-release
+apt install -y git 
+apt install -y tig
+apt-get install -y net-tools
 
 
-chmod +x mariadb.sh
+cd /tmp
+git clone https://github.com/PmaControl/Toolkit.git
+
+cd Toolkit
+chmod +x install-mariadb.sh
 
 
+./install-mariadb.sh -v 10.6 -p $password -d /srv/mysql
 
-./mariadb.sh -v 10.4 -p $password -d /srv/mysql
 
 
 apt-get install php7.4 apache2 graphviz php7.4-mysql php7.4-ldap php7.4-json php7.4-curl php7.4-cli php7.4-mbstring php7.4-intl php7.4-fpm libapache2-mod-php7.4 php7.4-gd php7.4-xml 
