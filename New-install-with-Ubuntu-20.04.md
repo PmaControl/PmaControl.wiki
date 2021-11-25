@@ -40,7 +40,6 @@ apt-get install mariadb-plugin-rocksdb mariadb-plugin-spider
 
 service mysql restart
 
-mysql -e  "INSTALL SONAME 'ha_spider'"
 mysql -e  "INSTALL SONAME 'ha_rocksdb'"
 
 
