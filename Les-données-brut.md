@@ -39,10 +39,12 @@ MariaDB [pma_new]> select * from ts_file;
 +----+-----------+
 | id | file_name |
 +----+-----------+
-|  3 | answer    |  <-- correspond à SHOW GLOBAL STATUS
+|  3 | answer    | <-- correspond à SHOW GLOBAL STATUS
+|  5 | database  |
 |  2 | hardware  |
+|  6 | service   |
 |  1 | ssh_stats |
-|  4 | variable  |  <-- correspond à SHOW GLOBAL VARIABLES
+|  4 | variable  | <-- correspond à SHOW GLOBAL VARIABLES
 +----+-----------+
 ```
 
