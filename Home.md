@@ -10,3 +10,4 @@ The main features are:
  * Replication best practice enforcement
  * Multiple cluster management
  * Proxy integration (ProxySQL, MaxScale, HAProxy, Spider)
+ * Tools on databases 
