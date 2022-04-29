@@ -14,4 +14,7 @@ The main features are:
 
 
 Installation : 
-* 
+* [Manuellement](https://github.com/PmaControl/PmaControl/wiki/Install)
+* [Debian 10](https://github.com/PmaControl/PmaControl/wiki/New-install-on-Debian-10-(Buster))
+* [Ubuntu 18.04](https://github.com/PmaControl/PmaControl/wiki/New-install-with-Ubuntu-18.04)
+* [Ubuntu 20.04](https://github.com/PmaControl/PmaControl/wiki/New-install-with-Ubuntu-20.04)
