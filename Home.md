@@ -19,6 +19,14 @@ The main features are:
 * [Ubuntu 18.04](https://github.com/PmaControl/PmaControl/wiki/New-install-with-Ubuntu-18.04)
 * [Ubuntu 20.04](https://github.com/PmaControl/PmaControl/wiki/New-install-with-Ubuntu-20.04)
 
+
+## Outils (Développeur) :
+
+
+## Outils (DBA) : 
+
+* [Purger et archiver les données obsolètes](https://github.com/PmaControl/PmaControl/wiki/Cleaner) 
+
 ## Outils : 
 
 * [Déploiement de clef SSH](https://github.com/PmaControl/PmaControl/wiki/D%C3%A9ploiement-de-clef-SSH)
