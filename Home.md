@@ -23,6 +23,8 @@ The main features are:
 
 * [Déploiement de clef SSH](https://github.com/PmaControl/PmaControl/wiki/D%C3%A9ploiement-de-clef-SSH)
 * [Ajouter les champs par DEFAULT]
+* [Créer un compte super administrateur](https://github.com/PmaControl/PmaControl/wiki/Create-administrator)
+
 
 ## Sauvegarde : 
 
