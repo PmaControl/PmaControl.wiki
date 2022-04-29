@@ -129,7 +129,7 @@ et le reste des tables (vide par defaults), à noter que toutes les tables gén�
 
 les tables qui sont exclues : 
 
-```
+
 
 * translation_*
 * slave_*
@@ -139,4 +139,4 @@ les tables qui sont exclues :
 * ts_value_*
 * ts_date_by_server
 
-```
+
