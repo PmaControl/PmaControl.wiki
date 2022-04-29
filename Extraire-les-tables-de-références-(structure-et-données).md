@@ -41,7 +41,7 @@ Les tables qui sont exporté avec les données : (avec une ligne pour chaque ins
 ```
 
 
-et le reste des tables (vide par defaults)
+et le reste des tables (vide par defaults), à noter que toutes les tables générer automtiquement ne sont pas incluses
 
 ```
 (
@@ -126,3 +126,17 @@ et le reste des tables (vide par defaults)
 
 ```
 
+
+les tables qui sont exclues : 
+
+```
+
+* translation_*
+* slave_*
+* master_*
+* variables_*
+* status_*
+* ts_value_*
+* ts_date_by_server
+
+```
