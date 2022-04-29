@@ -19,8 +19,17 @@ The main features are:
 * [Ubuntu 18.04](https://github.com/PmaControl/PmaControl/wiki/New-install-with-Ubuntu-18.04)
 * [Ubuntu 20.04](https://github.com/PmaControl/PmaControl/wiki/New-install-with-Ubuntu-20.04)
 
+## Outils : 
+
+* [Déploiement de clef SSH](https://github.com/PmaControl/PmaControl/wiki/D%C3%A9ploiement-de-clef-SSH)
+* [Ajouter les champs par DEFAULT]
+
+## Sauvegarde : 
+
+
 ## Développement : 
 
 * [Greffons](https://github.com/PmaControl/PmaControl/wiki/Plugin-structure)
 * [Comment marche le stockage des timeseries](https://github.com/PmaControl/PmaControl/wiki/Les-donn%C3%A9es-brut)
 * [Extraire les tables de références pour générer une installation complète](https://github.com/PmaControl/PmaControl/wiki/Extraire-les-tables-de-r%C3%A9f%C3%A9rences-(structure-et-donn%C3%A9es))
+
