@@ -26,11 +26,11 @@ The main features are:
 ## Outils (DBA) : 
 
 * [Purger et archiver les données obsolètes](https://github.com/PmaControl/PmaControl/wiki/Cleaner) 
+* [Ajouter les champs par DEFAULT]
 
-## Outils : 
+## Outils (Interne à PmaControl) : 
 
 * [Déploiement de clef SSH](https://github.com/PmaControl/PmaControl/wiki/D%C3%A9ploiement-de-clef-SSH)
-* [Ajouter les champs par DEFAULT]
 * [Créer un compte super administrateur](https://github.com/PmaControl/PmaControl/wiki/Create-administrator)
 
 
