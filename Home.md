@@ -11,3 +11,7 @@ The main features are:
  * Multiple cluster management
  * Proxy integration (ProxySQL, MaxScale, HAProxy, Spider)
  * Tools on databases 
+
+
+Installation : 
+* 
