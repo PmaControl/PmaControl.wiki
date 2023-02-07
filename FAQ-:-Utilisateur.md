@@ -34,6 +34,16 @@ lancer la commande suivante : `mysqld --tc-heuristic-recover=rollback`
 enfin redémarrer le serveur MySQL : `service mysql start`
 
 
+
+ts_value_slave_int
+ts_value_slave_text
+ts_value_slave_double
+ts_value_general_int
+ts_value_general_text
+ts_value_general_double
+ts_date_by_server
+
+
 ***
 > **Sur quel distribution GNU/Linux puis-je installer PmaControl ?**
 
