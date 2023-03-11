@@ -21,6 +21,11 @@ The main features are:
 * [Ubuntu 20.04](https://github.com/PmaControl/PmaControl/wiki/New-install-with-Ubuntu-20.04)
 
 
+
+## Dépannage
+
+
+
 ## Outils (Développeur) :
 
 
