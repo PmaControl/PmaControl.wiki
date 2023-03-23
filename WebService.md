@@ -16,10 +16,10 @@ EOF
 
 ```
 
-
-
-> ./glial Webservice addAccount /tmp/webservice.json --debug
-
+then execute the command : 
+```
+./glial Webservice addAccount /tmp/webservice.json --debug
+```
 
 Une fois excuter vous devez voir la ligne dans la table :
 
