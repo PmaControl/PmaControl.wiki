@@ -85,3 +85,15 @@ La commande :
 curl -v -K /tmp/password.tmp -F 'conf=@/tmp/config.json' "www.pmacontrol.com/en/webservice/pushServer"
 ```
 
+
+
+-----------------------------------------------------------------
+
+
+if you are on the server of PmaControl : 
+```
+pmacontrol webservice importFile config.json
+
+
+
+
