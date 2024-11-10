@@ -60,4 +60,5 @@ The main features are:
 
 ## Démo : 
 
-./install-docker-mariadb.sh -h 10.68.68.34 -u webservice -p webservice
+
+./install-docker-mariadb.sh -h 192.168.0.16 -u webservice -p my_secret_password
