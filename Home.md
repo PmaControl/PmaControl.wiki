@@ -60,4 +60,4 @@ The main features are:
 
 ## Démo : 
 
-
+./install-docker-mariadb.sh -h 10.68.68.34 -u webservice -p webservice
